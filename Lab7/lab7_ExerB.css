@@ -1,0 +1,295 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f6f9;
+    color: #222222;
+}
+
+/* Fixed Vertical Side Navigation */
+.sidenav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 180px;
+    height: 100%;
+    background-color: #1a237e;
+    padding-top: 25px;
+    z-index: 1000;
+}
+
+.sidenav a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 14px 22px;
+    font-size: 16px;
+    transition: background-color 0.3s, padding-left 0.3s;
+}
+
+/* Side Navigation Hover Effect */
+.sidenav a:hover {
+    background-color: #3949ab;
+    padding-left: 30px;
+}
+
+/* Main Content Area Offset */
+.main-content {
+    margin-left: 180px;
+}
+
+/* Full Width Banner */
+.banner {
+    position: relative;
+    width: 100%;
+}
+
+.banner img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.banner-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    padding: 20px 35px;
+    text-align: center;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 600px;
+}
+
+.banner-overlay h1 {
+    margin: 0 0 8px 0;
+    font-size: 28px;
+}
+
+.banner-overlay p {
+    margin: 0;
+    font-size: 16px;
+}
+
+/* General Section Styling */
+.section-box {
+    padding: 35px 30px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.section-box h2 {
+    color: #1a237e;
+    border-bottom: 2px solid #c5cae9;
+    padding-bottom: 8px;
+}
+
+/* Coach Profile Card */
+.profile-card {
+    background-color: #ffffff;
+    max-width: 360px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.coach-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #1a237e;
+}
+
+.profile-card h3 {
+    margin: 15px 0 5px 0;
+    font-size: 22px;
+}
+
+.coach-title {
+    color: #5c6bc0;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 0 0 12px 0;
+}
+
+.coach-desc {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555555;
+    margin-bottom: 16px;
+}
+
+.social-links {
+    margin-bottom: 18px;
+}
+
+.social-links a {
+    display: inline-block;
+    margin: 0 8px;
+    color: #1a237e;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.social-links a:hover {
+    text-decoration: underline;
+}
+
+.contact-btn {
+    display: inline-block;
+    width: 100%;
+    padding: 10px;
+    background-color: #1a237e;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: #3949ab;
+}
+
+/* Progress Bar Styling */
+.progress-wrapper {
+    margin-bottom: 15px;
+}
+
+.progress-container {
+    width: 100%;
+    height: 26px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background-color: #2e7d32;
+    color: #ffffff;
+    text-align: center;
+    line-height: 26px;
+    font-weight: bold;
+    font-size: 14px;
+    transition: width 0.3s ease;
+}
+
+.ready-text {
+    color: #2e7d32;
+    font-weight: bold;
+    min-height: 20px;
+    margin: 6px 0 0 0;
+}
+
+/* Sign Up Form Placed Over Background Image */
+.form-bg-container {
+    background-image: url("join_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+}
+
+.signup-form {
+    background-color: rgba(255, 255, 255, 0.94);
+    padding: 25px 30px;
+    border-radius: 8px;
+    width: 100%;
+    max-width: 440px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.signup-form h3 {
+    margin-top: 0;
+    color: #1a237e;
+    text-align: center;
+}
+
+.signup-form label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.signup-form input,
+.signup-form select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.submit-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    background-color: #1a237e;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #3949ab;
+}
+
+/* Responsive Media Query */
+@media screen and (max-width: 768px) {
+    .sidenav {
+        width: 100%;
+        height: auto;
+        position: relative;
+        padding-top: 0;
+        display: flex;
+        justify-content: space-around;
+    }
+
+    .sidenav a {
+        padding: 12px 10px;
+        text-align: center;
+    }
+
+    .sidenav a:hover {
+        padding-left: 10px;
+    }
+
+    .main-content {
+        margin-left: 0;
+    }
+
+    .form-bg-container {
+        padding: 20px 12px;
+    }
+
+    .signup-form {
+        padding: 20px 15px;
+        max-width: 100%;
+    }
+}
+
