@@ -1,0 +1,116 @@
+/* Import Google Font for headings (Playfair Display) and body (Plus Jakarta Sans) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap');
+
+:root {
+  /* Overriding Bootstrap variables */
+  --bs-primary: #0E7490;
+  --bs-primary-rgb: 14, 116, 144;
+  --bs-body-font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --bs-body-color: #22333B;
+  --brand: #0E7490;
+  --brand-dark: #0B3C49;
+  --brand-sand: #FDF6E7;
+  --brand-accent: #F2B544;
+}
+
+/* Typography and Section Accents */
+h1, h2, h3, .navbar-brand {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.section-title {
+  color: var(--brand-dark);
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0;
+  width: 50px;
+  height: 3px;
+  background-color: var(--brand-accent);
+}
+
+.section-title-left::after {
+  left: 0;
+  transform: none;
+}
+
+/* Custom Backgrounds and Navbar */
+.bg-brand-dark {
+  background-color: var(--brand-dark) !important;
+}
+
+.bg-brand-sand {
+  background-color: var(--brand-sand);
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-accent) !important;
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Branded Button Class */
+.btn-brand-accent {
+  background-color: var(--brand-accent);
+  color: #1a202c;
+  font-weight: 600;
+  border: none;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-brand-accent:hover {
+  background-color: #e0a332;
+  color: #1a202c;
+  transform: translateY(-1px);
+}
+
+/* Hero Carousel Slides */
+.hero-slide {
+  min-height: 75vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+}
+
+.slide-1 {
+  background-image: linear-gradient(135deg, #0E7490 0%, #0B3C49 100%);
+}
+.slide-2 {
+  background-image: linear-gradient(135deg, #0B3C49 0%, #155E75 60%, #D97706 100%);
+}
+.slide-3 {
+  background-image: linear-gradient(135deg, #164E63 0%, #0E7490 100%);
+}
+
+/* Room Card Visual Headers */
+.room-img-1 {
+  height: 190px;
+  background-size: cover;
+  background-image: linear-gradient(135deg, #38BDF8 0%, #0E7490 100%);
+}
+.room-img-2 {
+  height: 190px;
+  background-size: cover;
+  background-image: linear-gradient(135deg, #F2B544 0%, #0E7490 100%);
+}
+.room-img-3 {
+  height: 190px;
+  background-size: cover;
+  background-image: linear-gradient(135deg, #BAE6FD 0%, #0B3C49 100%);
+}
+
+/* Highlight popular card */
+.card-featured {
+  border: 2px solid var(--brand);
+}
