@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap');
+
+/* Root Theme Variables and Bootstrap Overrides */
+:root {
+  --bs-primary: #5B21B6;
+  --bs-primary-rgb: 91, 33, 182;
+  --bs-body-font-family: 'Inter', Arial, sans-serif;
+  --brand-purple: #5B21B6;
+  --brand-dark: #1E1B4B;
+  --brand-accent: #F5B841;
+}
+
+/* Typography and Paragraph Spacing */
+h1, h2, h3, h5, .navbar-brand {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Navigation Bar and Active Link Styling */
+.bg-brand-purple {
+  background-color: var(--brand-purple) !important;
+}
+
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.navbar .nav-link.active {
+  color: var(--brand-accent) !important;
+  font-weight: 600;
+  border-bottom: 2px solid var(--brand-accent);
+}
+
+/* Branded Accent Button */
+.btn-brand-accent {
+  background-color: var(--brand-accent);
+  color: #1E1B4B;
+  font-weight: 600;
+  border: none;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.btn-brand-accent:hover {
+  background-color: #e5a62b;
+  color: #1E1B4B;
+  transform: translateY(-1px);
+}
+
+/* Hero Header Banner */
+.hero-header {
+  background-image: linear-gradient(135deg, #1E1B4B 0%, #4C1D95 60%, #6D28D9 100%);
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+
+/* Section Heading Underline */
+.section-heading {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.4rem;
+}
+
+.section-heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 3px;
+  background-color: var(--brand-accent);
+}
+
+/* Product Cards and Hover Lift Effect */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.product-img-1 {
+  height: 160px;
+  background-size: cover;
+  background-image: linear-gradient(135deg, #A78BFA 0%, #6D28D9 100%);
+}
+
+.product-img-2 {
+  height: 160px;
+  background-size: cover;
+  background-image: linear-gradient(135deg, #F5B841 0%, #7C3AED 100%);
+}
+
+.product-img-3 {
+  height: 160px;
+  background-size: cover;
+  background-image: linear-gradient(135deg, #93C5FD 0%, #1E1B4B 100%);
+}
+
+.price-tag {
+  color: var(--brand-purple);
+  font-weight: 700;
+}
+
+footer {
+  background-color: var(--brand-dark);
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 0;
+}
